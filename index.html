@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEN APP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="image/WhatsApp Image 2025-12-05 at 22.34.51.jpeg">
+    <link rel="shortcut icon" type="image/jpeg" href="image/WhatsApp Image 2025-12-05 at 22.34.51.jpeg">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="image/WhatsApp Image 2025-12-05 at 22.34.51.jpeg" alt="AppCheon Logo">
+                </div>
+                <div class="header-text">
+                    <h2>ZEN APP</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h3 class="section-title">
+                <span class="icon">⊞</span>
+                ZENAPP WEB CLONE
+            </h3>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Card 1: Akademi Crypto -->
+                <a href="akademi-crypto.html" target="_blank" rel="noopener" class="product-card-link">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="image/crypto.jpeg" alt="Akademi Crypto">
+                        </div>
+                        <div class="card-body">
+                            <span class="wifi-icon">◐</span>
+                            <span class="card-title">Akademi Crypto</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 2: Trade with Suli -->
+                <a href="trade-with-suli.html" target="_blank" rel="noopener" class="product-card-link">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="image/suli.jpeg" alt="Trade with Suli">
+                        </div>
+                        <div class="card-body">
+                            <span class="wifi-icon">◐</span>
+                            <span class="card-title">Trade with Suli</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 3: Ternak Uang -->
+                <a href="ternak-uang.html" target="_blank" rel="noopener" class="product-card-link">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="image/ternak uang.jpeg" alt="ternak-uang">
+                        </div>
+                        <div class="card-body">
+                            <span class="wifi-icon">◐</span>
+                            <span class="card-title">Ternak Uang</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Social Section -->
+        <section class="social-section">
+            <div class="social-info">
+                <p>
+                    <strong>Tiktok:</strong>
+                    <span class="highlight">@ZENAPP.official</span>
+                </p>
+                <p>
+                    <strong>Beli Akses Web clone</strong>
+                    <span class="sub-text">(Modul)</span>
+                    <strong>hanya di :</strong>
+                    <a href="https://lynk.id/miyata" target="_blank" rel="noopener" class="link">https://lynk.id/miyata</a>
+                </p>
+                <p>
+                    <strong>Beli All Mirror:</strong>
+                    <a href="https://appcheon.com" target="_blank" rel="noopener" class="link">ZENAPP.com</a>
+                </p>
+                <p>
+                    <strong>Join Discord:</strong>
+                    <button class="discord-btn" onclick="copyDiscord()">Klik Join discord</button>
+                </p>
+            </div>
+
+            <!-- Warning Alert -->
+            <div class="warning-alert">
+                <p class="warning-title">
+                    <span class="warning-icon">⚠️</span>
+                    WAJIB BACA!
+                </p>
+                <p class="warning-text">
+                    Saat kalian membeli akses maka admin akan meng-invite email milik kalian sendiri untuk diberikan akses,
+                    Maka kalian tidak boleh membagikan produk kita ,Harap Laporkan aenilahnya dan kalian akan mendapat 
+                    Reward secara GRATIS! yaitu :
+                </p>
+                <ul class="reward-list">
+                    <li>Akses Web LIFETIME</li>
+                    <li>Membership AC 1 Bulan</li>
+                </ul>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <div class="footer-content">
+                    <p class="footer-creator">Made by <strong>Adli</strong> 💻</p>
+                    <p class="footer-support">Ada bug? Hubungi: <a href="https://wa.me/6281284256651" target="_blank" rel="noopener" class="contact-link">+62 812-3456-7890</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function copyDiscord() {
+            const discordLink = "https://discord.gg/appcheon";
+            navigator.clipboard.writeText(discordLink).then(() => {
+                const btn = event.target;
+                const originalText = btn.textContent;
+                btn.textContent = "Copied!";
+                btn.classList.add("copied");
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.classList.remove("copied");
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

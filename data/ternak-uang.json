@@ -1,0 +1,85 @@
+{
+  "pageTitle": "Ternak Uang",
+  "pageDescription": "Pilih kategori dan filter level untuk melihat modul sesuai tingkat kesulitan.",
+  "modules": [
+    {
+      "id": 1,
+      "title": "Investasi Dasar",
+      "category": "Investasi",
+      "level": 0,
+      "description": "Pengenalan investasi dan prinsip dasar. Pelajari konsep dasar investasi, jenis-jenis investasi, dan cara memulai investasi dengan benar.",
+      "thumbnail": "image/ternak uang.jpeg",
+      "banner_image": "",
+      "youtube_url": "https://www.youtube.com",
+      "pdf_url": "",
+      "materials": [
+        {
+          "name": "Pengenalan Investasi - Part 1",
+          "url": "https://www.youtube.com"
+        },
+        {
+          "name": "Prinsip Dasar Investasi - Part 2",
+          "url": "https://www.youtube.com"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Strategi Alokasi Aset",
+      "category": "Investasi",
+      "level": 2,
+      "description": "Cara membagi portofolio sesuai tujuan. Pelajari bagaimana mengalokasikan aset dengan bijak untuk mencapai tujuan keuangan Anda.",
+      "thumbnail": "image/ternak uang.jpeg",
+      "banner_image": "",
+      "youtube_url": "https://www.youtube.com",
+      "pdf_url": "",
+      "materials": [
+        {
+          "name": "Strategi Alokasi Aset - Part 1",
+          "url": "https://www.youtube.com"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Live Replay: Market Analysis",
+      "category": "Live Replay",
+      "level": 2,
+      "description": "Rekaman analisis pasar langsung. Tonton kembali sesi analisis pasar yang telah dilakukan sebelumnya.",
+      "thumbnail": "image/ternak uang.jpeg",
+      "youtube_url": "https://www.youtube.com",
+      "materials": []
+    },
+    {
+      "id": 4,
+      "title": "Psikologi Trading",
+      "category": "Mindset",
+      "level": 0,
+      "description": "Kontrol emosi dan manajemen risiko. Pelajari bagaimana mengendalikan emosi saat trading dan mengelola risiko dengan baik.",
+      "thumbnail": "image/ternak uang.jpeg",
+      "youtube_url": "https://www.youtube.com",
+      "materials": []
+    },
+    {
+      "id": 5,
+      "title": "Strategi Scalping Lanjut",
+      "category": "Trading",
+      "level": 4,
+      "description": "Teknik scalping untuk trader berpengalaman. Pelajari strategi scalping tingkat lanjut untuk trader yang sudah berpengalaman.",
+      "thumbnail": "image/ternak uang.jpeg",
+      "youtube_url": "https://www.youtube.com",
+      "materials": []
+    },
+    {
+      "id": 6,
+      "title": "Tutorial: Setting Tools",
+      "category": "Tutorials",
+      "level": 0,
+      "description": "Panduan memasang dan menggunakan tools trading. Pelajari cara setup dan menggunakan berbagai tools trading yang tersedia.",
+      "thumbnail": "image/ternak uang.jpeg",
+      "youtube_url": "https://www.youtube.com",
+      "materials": []
+    }
+  ]
+}
+
